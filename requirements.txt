@@ -1,3 +1,13 @@
+# Dependencias del Laboratorio 5. Instalar con:
+#   python -m pip install -r requirements.txt
+# NLTK necesita además el léxico de VADER, que se descarga aparte:
+#   python -c "import nltk; nltk.download('vader_lexicon')"
+
 pandas>=2.0
+numpy>=1.24
+scipy>=1.10
 scikit-learn>=1.3
 matplotlib>=3.7
+nltk>=3.8
+wordcloud>=1.9
+joblib>=1.3

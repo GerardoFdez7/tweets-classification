@@ -1,4 +1,4 @@
-data/train.csv
+data/
 artifacts/
 __pycache__/
 *.pyc
